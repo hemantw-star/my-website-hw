@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isha Tea and Snacks Center</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    section {
+      padding: 80px 20px;
+      min-height: 100vh;
+    }
+    #home { background: #f4f4f4; }
+    #about { background: #ddd; }
+    #services { background: #bbb; }
+    #contact { background: #999; }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+	.about-text {
+      max-width: 700px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.6;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+	<a href="#login">Login</a> <!-- New Login Link -->
+  </nav>
+
+</header>
+
+<section id="home">
+  <h1>Welcome to Isha Tea and Snacks Center</h1>
+  <p>Enjoy a cup of tea with some delicious snacks 🍵🥪</p>
+  
+  <!-- Tea Image -->
+  <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Tea" height=25% width=25%>
+
+  <!-- Snacks Image -->
+  <img src="https://images.unsplash.com/photo-1730191843435-073792ba22bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Snacks" height=25% width=25%>
+
+
+</section>
+
+<section id="about">
+<div class="about-text">
+    <p>
+      Hi, I’m a tea and snacks lover 🍵🥪. I believe that life’s best moments are 
+      enjoyed with a warm cup of tea and a plate of freshly made snacks.  
+    </p>
+    <p>
+      From crispy samosas to soft sandwiches, from masala chai to green tea, 
+      I enjoy exploring different flavors and sharing them with friends and family.  
+      For me, tea isn’t just a drink – it’s a way to relax, connect, and refresh.
+    </p>
+    <p>
+      On this website, I share my passion for tasty bites and refreshing sips, 
+      hoping to bring a little warmth and happiness to everyone who visits.  
+    </p>
+  </div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+  <div class="about-text">
+    <p>We provide a wide range of tea and snack services to make your day refreshing:</p>
+    <ul style="text-align:left; max-width:600px; margin:auto; font-size:18px; line-height:1.6;">
+      <li>☕ Freshly Brewed Tea – Masala Chai, Green Tea, Herbal & Iced Tea.</li>
+      <li>🥪 Delicious Snacks – Samosas, Sandwiches, Pakoras, Biscuits & more.</li>
+      <li>🚚 Quick Delivery – Hot tea and snacks delivered to your doorstep.</li>
+      <li>🎉 Event Catering – Perfect tea-time packages for parties & meetings.</li>
+      <li>🎁 Custom Snack Boxes – Tea + snack combos for gifting.</li>
+      <li>🛋 Relax & Refresh – A cozy place to enjoy your tea-time break.</li>
+    </ul>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: nayanawakchaware@gmail.com</p>
+  <p>Address: Shop No.5, Majas Road, Near Income Tax Colony, Jogeshwari (East), Mumbai - 400 060</p>
+  <p>Mobile No: +91 9594051346</p>
+</section>
+
+<section id="login">
+  <h2>Login</h2>
+  <div style="max-width:400px; margin:auto; padding:20px; background:#fff; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2);">
+    <form action="dashboard.html" method="post">
+      <label for="username">Username:</label><br>
+      <input type="text" id="username" name="username" required 
+             style="width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px;"><br>
+
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password" required 
+             style="width:100%; padding:10px; margin:10px 0; border:1px solid #ccc; border-radius:5px;"><br>
+
+      <button type="submit" 
+              style="width:100%; background:#333; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">
+        Login
+      </button>
+    </form>
+  </div>
+</section>
+
+
+<footer>
+  <p>&copy; 2025 Isha Tea and Snacks Corder</p>
+</footer>
+
+</body>
+</html>
